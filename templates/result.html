@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf2ff;
+            text-align: center;
+        }
+
+        .result {
+            background: white;
+            width: 350px;
+            margin: 70px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px gray;
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="result">
+
+        <h1>Result Card 🏆</h1>
+        <h2>Hello, {{ name }}!</h2>
+
+        <p>Total Marks: {{ total }} / 300</p>
+
+        <p>Percentage: {{ percentage }}%</p>
+
+        <h2>Grade: {{ grade }}</h2>
+
+        <h3>{{ message }}</h3>
+
+        <a href="/">Calculate Again</a>
+
+
+    </div>
+
+</body>
+
+</html>

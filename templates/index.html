@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Grade Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf2ff;
+            text-align: center;
+        }
+
+
+        .container {
+            background: white;
+            width: 350px;
+            margin: 70px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px gray;
+        }
+
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h2>Grade Calculator</h2>
+
+        <form action="/result" method="POST">
+
+            <input type="text" name="name" placeholder="Student Name" required>
+
+            <input type="number" name="maths" placeholder="Maths Marks" min="0" max="100" required>
+
+            <input type="number" name="science" placeholder="Science Marks" min="0" max="100" required>
+            <input type="number" name="english" placeholder="English Marks" min="0" max="100" required>
+
+            <button type="submit">Calculate Grade</button>
+
+        </form>
+
+    </div>
+
+</body>
